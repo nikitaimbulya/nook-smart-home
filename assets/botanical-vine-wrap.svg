@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 660" fill="none">
+ <defs>
+  <linearGradient id="stem" x1="20" y1="20" x2="500" y2="640" gradientUnits="userSpaceOnUse"><stop stop-color="#b5d98b"/><stop offset=".42" stop-color="#4d8b50"/><stop offset="1" stop-color="#2f7045"/></linearGradient>
+  <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4f4bd"/><stop offset=".4" stop-color="#9bcf72"/><stop offset="1" stop-color="#397b49"/></linearGradient>
+  <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f8d5"/><stop offset=".55" stop-color="#b2d982"/><stop offset="1" stop-color="#57965a"/></linearGradient>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.3"/></filter>
+  <g id="leafPair">
+   <path d="M0 0C-22-20-43-18-51-3C-36 13-16 13 0 0Z" fill="url(#leaf)"/>
+   <path d="M-5-2L-43-5" stroke="#e9f4d0" stroke-width="1.3" opacity=".65"/>
+   <path d="M0 0C8-24 27-32 41-20C38-2 20 8 0 0Z" fill="url(#leafLight)"/>
+   <path d="M4-3L34-18" stroke="#edf6d8" stroke-width="1.2" opacity=".65"/>
+  </g>
+ </defs>
+ <!-- soft shadow beneath the living stem -->
+ <path d="M23 86C46 39 100 29 166 38C244 48 304 23 374 34C451 45 491 83 488 151C485 214 503 262 484 331C465 402 505 470 482 536C462 595 408 624 340 615C260 605 201 635 129 616C62 598 25 562 34 496C43 429 15 371 34 306C51 245 6 155 23 86Z" stroke="#244e32" stroke-width="9" opacity=".10" filter="url(#soft)"/>
+ <!-- one continuous wandering vine, deliberately irregular rather than a rigid frame -->
+ <path d="M23 86C46 39 100 29 166 38C219 45 242 57 294 40C351 22 413 30 455 62C493 91 482 139 488 184C495 236 501 266 484 331C468 391 501 436 488 492C477 552 441 594 386 610C335 625 291 601 238 616C174 635 111 619 67 588C24 558 34 512 38 462C43 407 18 365 34 306C50 247 8 155 23 86Z" stroke="url(#stem)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M25 86C48 42 100 32 166 41C219 48 243 60 294 43C351 25 411 33 452 65" stroke="#d5e9a9" stroke-width="1.3" opacity=".7" stroke-linecap="round"/>
+ <!-- leaf clusters distributed around all four sides -->
+ <g transform="translate(92 37) rotate(-18)"><use href="#leafPair"/></g>
+ <g transform="translate(204 47) rotate(24) scale(.9)"><use href="#leafPair"/></g>
+ <g transform="translate(334 31) rotate(-22) scale(1.05)"><use href="#leafPair"/></g>
+ <g transform="translate(456 84) rotate(68)"><use href="#leafPair"/></g>
+ <g transform="translate(489 222) rotate(100) scale(.9)"><use href="#leafPair"/></g>
+ <g transform="translate(484 390) rotate(112) scale(1.05)"><use href="#leafPair"/></g>
+ <g transform="translate(468 548) rotate(155)"><use href="#leafPair"/></g>
+ <g transform="translate(351 615) rotate(188) scale(.95)"><use href="#leafPair"/></g>
+ <g transform="translate(220 617) rotate(205)"><use href="#leafPair"/></g>
+ <g transform="translate(83 596) rotate(225) scale(.92)"><use href="#leafPair"/></g>
+ <g transform="translate(35 470) rotate(270)"><use href="#leafPair"/></g>
+ <g transform="translate(31 302) rotate(285) scale(.9)"><use href="#leafPair"/></g>
+ <g transform="translate(22 150) rotate(300)"><use href="#leafPair"/></g>
+ <!-- a few young tendrils curl outward from beneath the card -->
+ <path d="M168 39C146 17 158 3 176 9C188 14 185 26 175 28" stroke="#6eaa60" stroke-width="2.2" stroke-linecap="round"/>
+ <path d="M484 331C512 311 520 326 508 340C501 348 490 343 493 334" stroke="#6eaa60" stroke-width="2.2" stroke-linecap="round"/>
+ <path d="M67 588C40 620 25 605 36 590C43 581 55 586 52 596" stroke="#6eaa60" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

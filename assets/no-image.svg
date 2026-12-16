@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eef1f5"/>
+  <rect x="285" y="190" width="230" height="170" rx="18" fill="#d5dce6"/>
+  <circle cx="355" cy="250" r="24" fill="#b2bdcc"/>
+  <path d="M300 335l75-75 55 55 35-35 45 55H300z" fill="#b2bdcc"/>
+  <text x="400" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#7d899a">Нет изображения</text>
+</svg>
